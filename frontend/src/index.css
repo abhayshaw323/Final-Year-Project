@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@theme { --font-display:"Space Grotesk",sans-serif; --font-sans:"Inter",system-ui,sans-serif; }
+body{background:#0a1128;color:#e2e8f8;font-family:var(--font-sans);}
+h1,h2,h3,.font-display{font-family:var(--font-display);}
+.card{background:#111a3a;border:1px solid #223063;border-radius:14px;}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.6rem 1.1rem;border-radius:10px;font-weight:600;transition:.2s;cursor:pointer;}
+.btn-primary{background:linear-gradient(135deg,#7c5cff,#3b82f6);color:#fff;}
+.btn-primary:hover{filter:brightness(1.12);}
+.btn-ghost{border:1px solid #2f3f80;color:#cdd6f6;}
+.btn-ghost:hover{background:#18244d;}
+.input{width:100%;background:#0a1128;border:1px solid #2a3a76;border-radius:10px;padding:.65rem .9rem;outline:none;}
+.input:focus{border-color:#7c5cff;box-shadow:0 0 0 3px #7c5cff33;}
+.wave span{display:inline-block;width:4px;margin:0 2px;border-radius:2px;background:#7c5cff;animation:w 1.2s ease-in-out infinite;}
+@keyframes w{0%,100%{height:10px}50%{height:46px}}
+@media (prefers-reduced-motion:reduce){.wave span{animation:none;height:24px}}
